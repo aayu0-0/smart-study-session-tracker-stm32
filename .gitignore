@@ -1,0 +1,8 @@
+Debug/
+build/
+*.o
+*.elf
+*.map
+*.log
+.settings/
+.vscode/
