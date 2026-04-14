@@ -1,0 +1,5 @@
+../Core/Src/sensor.c:19:13:delay_us	16	static
+../Core/Src/sensor.c:27:13:Ultrasonic_Trigger	8	static
+../Core/Src/sensor.c:40:6:Ultrasonic_Init	16	static
+../Core/Src/sensor.c:53:10:Ultrasonic_GetDistance	16	static
+../Core/Src/sensor.c:91:6:Ultrasonic_IsPresent	24	static

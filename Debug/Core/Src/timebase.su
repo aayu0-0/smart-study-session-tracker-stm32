@@ -1,0 +1,12 @@
+../Core/Src/timebase.c:10:10:timebase_get_ms	8	static
+../Core/Src/timebase.c:12:6:timebase_init	16	static
+../Core/Src/timebase.c:25:6:timebase_session_start	24	static
+../Core/Src/timebase.c:32:6:timebase_tick_active	24	static
+../Core/Src/timebase.c:40:6:timebase_on_leave	24	static
+../Core/Src/timebase.c:49:14:timebase_tick_inactive	24	static
+../Core/Src/timebase.c:65:6:timebase_on_return	24	static
+../Core/Src/timebase.c:75:10:timebase_get_active	16	static
+../Core/Src/timebase.c:76:10:timebase_get_current_absence	16	static
+../Core/Src/timebase.c:77:10:timebase_get_total_away	16	static
+../Core/Src/timebase.c:78:10:timebase_get_session_elapsed	16	static
+../Core/Src/timebase.c:79:10:timebase_goal_reached	16	static

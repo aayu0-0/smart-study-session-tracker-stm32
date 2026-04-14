@@ -1,0 +1,10 @@
+../Core/Src/log.c:38:13:transmit	2
+../Core/Src/log.c:47:20:level_str	5
+../Core/Src/log.c:61:6:log_init	1
+../Core/Src/log.c:87:6:log_event	1
+../Core/Src/log.c:112:13:log_msg	1
+../Core/Src/log.c:124:6:log_info	1
+../Core/Src/log.c:125:6:log_warn	1
+../Core/Src/log.c:126:6:log_error	1
+../Core/Src/log.c:133:6:log_separator	1
+../Core/Src/log.c:149:6:log_timestamp	1

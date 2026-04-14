@@ -1,0 +1,4 @@
+../Core/Src/stateMachine.c:14:6:FSM_init	2
+../Core/Src/stateMachine.c:29:6:FSM_on_motion	5
+../Core/Src/stateMachine.c:66:6:FSM_on_no_motion	1
+../Core/Src/stateMachine.c:81:6:FSM_update	13
